@@ -87,14 +87,14 @@ The op field is used to identify the type of instruction.
 In a load instruction, data is retrieved from memory and stored in a register specified by the instruction.
 The calculated memory address is used to fetch data from memory. 
 
-> * lw $rt, immed($rs)
+> lw $rt, immed($rs)
 
 **Store Instruction:**
-
+ 
 In a store instruction, data from a register specified by the instruction is stored in memory.
 The calculated memory address is used to determine where the data should be stored in memory.
 
-> * sw $rt, immed($rs)
+> sw $rt, immed($rs)
 
 > **Example**: lw $s0, 24($t3)
 
