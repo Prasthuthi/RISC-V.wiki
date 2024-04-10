@@ -1,4 +1,4 @@
-## Status Register
+# Status Register
 
 The status register is a hardware register that contains information about the state of the processor. Individual bits are implicitly or explicitly read and/or written by the machine code instructions executing on the processor.
 
@@ -35,7 +35,7 @@ The mode bits (0, 2, and 4) indicate whether the processor is in kernel mode, us
 When an exception occurs, the status register's stack is used to save the current state, including mode and interrupt enable/disable status.
 Upon returning from the exception, the processor can restore the previous mode and interrupt settings from the stack.
 
-## Cause Register
+# Cause Register
 
 Cause register provides essential information about the type of exception or interrupt that has occurred, allowing the operating system to respond appropriately and ensure the system's stability and reliability.
 
