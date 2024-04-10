@@ -16,9 +16,9 @@ Bits 8 to 15 of the status register are used as interrupt masks. Each bit corres
     
      * Bit 0 and Bit 1: Current mode and enable/disable status.
 
-     *Bit 2 and Bit 3: Previous mode and enable/disable status.
+     * Bit 2 and Bit 3: Previous mode and enable/disable status.
 
-     *Bit 4 and Bit 5: Mode and enable/disable status before the previous state.
+     * Bit 4 and Bit 5: Mode and enable/disable status before the previous state.
 
 ### Mode Information:
 
